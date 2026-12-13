@@ -1,0 +1,8 @@
+# Godot editor cache
+game/.godot/
+# Raw OpenStreetMap downloads (re-download with the command in README)
+tools/data/
+# OS / editor junk
+.DS_Store
+*.tmp
+export/
